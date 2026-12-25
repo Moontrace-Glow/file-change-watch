@@ -1,0 +1,12 @@
+{
+  "name": "pi",
+  "description": "Pi coding agent TypeScript extension events",
+  "agent": "pi",
+  "toolName": ["toolName", "tool_name"],
+  "toolAllow": ["^(write|edit)$"],
+  "paths": ["input.path", "args.path", "tool_input.path"],
+  "sessionId": ["sessionId", "session_id"],
+  "toolCallId": ["toolCallId", "tool_call_id"],
+  "cwd": ["cwd"],
+  "autoPaths": true
+}

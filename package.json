@@ -1,0 +1,39 @@
+{
+  "name": "file-change-watch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "通用的文件改动实时监视面板，与 Agent 解耦",
+  "bin": {
+    "file-watch": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "npm run build:web && npm run build:node",
+    "build:web": "vite build",
+    "build:node": "tsc -p tsconfig.node.json && node -e \"require('fs').cpSync('src/adapters/presets','dist/adapters/presets',{recursive:true})\"",
+    "build:vscode": "npm --prefix vscode-extension install --no-audit --no-fund && npm --prefix vscode-extension run build",
+    "demo": "node scripts/demo.mjs",
+    "emit": "tsx src/adapters/emit.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "ignore": "^5.3.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/vscode": "^1.90.0",
+    "@types/ws": "^8.5.13",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

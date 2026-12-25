@@ -1,0 +1,11 @@
+{
+  "layers": [
+    { "name": "应用层", "match": ["src/app/**", "src/controllers/**", "src/web/**", "src/vscode-ext/**"] },
+    { "name": "领域层", "match": ["src/domain/**"] },
+    { "name": "基础设施层", "match": ["src/infra/**", "src/db/**"] },
+    { "name": "核心层", "match": ["src/core/**", "src/server/**", "src/adapters/**"] },
+    { "name": "测试", "match": ["tests/**", "**/*.test.ts", "**/*.spec.ts"] },
+    { "name": "配置与构建", "match": ["*.json", "*.config.*", "index.html", "Dockerfile", "*.md"] }
+  ],
+  "fallback": "其他"
+}

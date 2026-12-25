@@ -1,0 +1,25 @@
+{
+  "watchRoots": ["."],
+  "ignore": [
+    ".git/**",
+    "node_modules/**",
+    "dist/**",
+    "build/**",
+    ".next/**",
+    "coverage/**",
+    ".file-watch/**",
+    "*.lock",
+    "package-lock.json",
+    "yarn.lock",
+    "pnpm-lock.yaml",
+    "*.tmp",
+    "*.swp",
+    "*~"
+  ],
+  "archMap": "./arch.map.json",
+  "annotationFile": "./.file-watch/events.jsonl",
+  "changeLog": "./.file-watch/changes.jsonl",
+  "debounceMs": 80,
+  "stabilityMs": 100,
+  "activeTtlMs": 3000
+}

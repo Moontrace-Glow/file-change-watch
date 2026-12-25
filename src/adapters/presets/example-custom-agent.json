@@ -1,0 +1,12 @@
+{
+  "name": "example-custom-agent",
+  "description": "示例：任意自研 Agent 只需复制本文件并改字段名，无需写代码",
+  "agent": "my-agent",
+  "toolName": ["event"],
+  "toolAllow": ["^(file_saved|file_deleted)$"],
+  "paths": ["metadata.target", "payload.files"],
+  "sessionId": ["run.id"],
+  "toolCallId": ["step.id"],
+  "cwd": ["workspace"],
+  "autoPaths": true
+}

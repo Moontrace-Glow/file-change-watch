@@ -1,0 +1,13 @@
+{
+  "name": "generic",
+  "description": "通用预设：自动识别任意 Agent 的 JSON 字段名，无需改代码",
+  "agent": "generic",
+  "toolName": [],
+  "toolAllow": [],
+  "paths": [],
+  "sessionId": ["session_id", "sessionId", "run_id", "conversationId"],
+  "toolCallId": ["tool_call_id", "toolCallId", "callId", "tool_use_id"],
+  "cwd": ["cwd", "project_dir"],
+  "autoPaths": true,
+  "pathKeys": ["file_?path", "filepath", "target_?path", "target", "edited_?file_?paths", "filename", "file", "path", "uri", "changed"]
+}

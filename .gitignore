@@ -1,0 +1,13 @@
+node_modules/
+dist/
+vscode-extension/node_modules/
+vscode-extension/dist/
+.file-watch/
+.ai-watch/
+.workbuddy/
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db

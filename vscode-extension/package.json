@@ -1,0 +1,36 @@
+{
+  "name": "file-change-watch-vscode",
+  "displayName": "文件改动监视",
+  "version": "0.1.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "fileChangeWatch.open",
+        "title": "文件改动监视：打开面板"
+      },
+      {
+        "command": "fileChangeWatch.restart",
+        "title": "文件改动监视：重启服务"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "file-change-watch": "file:.."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "claude-code",
+  "description": "Claude Code PostToolUse / PreToolUse hooks",
+  "agent": "claude-code",
+  "toolName": ["tool_name"],
+  "toolAllow": ["^(Write|Edit|MultiEdit|NotebookEdit)$"],
+  "paths": ["tool_input.file_path", "tool_input.notebook_path"],
+  "sessionId": ["session_id"],
+  "toolCallId": ["tool_use_id"],
+  "cwd": ["cwd"],
+  "autoPaths": false
+}

@@ -1,0 +1,12 @@
+{
+  "name": "workbuddy",
+  "description": "WorkBuddy / CodeBuddy hooks（兼容 Claude Code Hooks 规范）",
+  "agent": "workbuddy",
+  "toolName": ["tool_name"],
+  "toolAllow": ["^(Write|Edit|MultiEdit|NotebookEdit)$"],
+  "paths": ["tool_input.file_path", "tool_input.path"],
+  "sessionId": ["session_id"],
+  "toolCallId": ["tool_use_id"],
+  "cwd": ["cwd"],
+  "autoPaths": true
+}

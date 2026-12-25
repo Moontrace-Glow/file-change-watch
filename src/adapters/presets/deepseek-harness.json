@@ -1,0 +1,12 @@
+{
+  "name": "deepseek-harness",
+  "description": "DeepSeek Harness tools/post-execute 拦截点",
+  "agent": "deepseek-harness",
+  "toolName": ["tool", "tool_name", "name"],
+  "toolAllow": ["^(write|edit|str_replace_editor)$"],
+  "paths": ["args.file_path", "input.path", "params.path", "result.edited_filepaths"],
+  "sessionId": ["session_id", "sessionId"],
+  "toolCallId": ["callId", "tool_use_id", "toolCallId"],
+  "cwd": ["cwd"],
+  "autoPaths": true
+}

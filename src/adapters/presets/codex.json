@@ -1,0 +1,12 @@
+{
+  "name": "codex",
+  "description": "OpenAI Codex hooks.json / config.toml hooks",
+  "agent": "codex",
+  "toolName": ["tool_name"],
+  "toolAllow": ["^(apply_patch|write_file|exec_command)$"],
+  "paths": ["tool_input.path", "tool_input.file_path"],
+  "sessionId": ["session_id", "thread_id"],
+  "toolCallId": ["call_id", "tool_use_id"],
+  "cwd": ["cwd"],
+  "autoPaths": true
+}
